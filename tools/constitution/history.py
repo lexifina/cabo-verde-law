@@ -59,10 +59,10 @@ CHECK = {
              'seguida de "PARTE VI"). A página 18 da digitalização repete a página 17 e foi ignorada. '
              'Na comparação com a republicação de 1995 foram corrigidas mais 63 leituras (por exemplo "É" lido "E" em 15 '
              'parágrafos, "A plataforma", "f) A independência", letras de alínea), cada uma conferida na imagem de 1992.'),
-    '1995': 'CHECK95',
+    '1995': ('323/323 artigos (os 322 de 1992 e o Artigo 316º-A, impresso no seu lugar como "Artigo 316-A"); 29 662 palavras, das quais 29 316 (98,8%) lidas igualmente por pelo menos duas de três passagens independentes de reconhecimento óptico (página inteira e duas por colunas); as restantes, em 285 pontos, foram comparadas com o texto de 1992 conferido: 174 lidas na imagem de 1995, 111 são letras de alínea em itálico, numerais de títulos e palavras coladas pelo reconhecimento, iguais ao texto de 1992. A republicação foi transcrita tal como impressa, com as suas gralhas (por exemplo "Independância", "governoção", "após e entrada", "Tribunal da Contas"); difere de 1992 também no artigo 8º ("dez estrelas", "em dois grupos de cinco") e no artigo 319º ("Conselho da Magistratura"). A comparação não distingue maiúsculas de minúsculas.'),
 }
 
-HEAD = re.compile(r"^(PARTE|TÍTULO|CAPÍTULO|CAPITULO|SECÇÃO)\b")
+HEAD = re.compile(r"^(PARTE|TÍTULO|TITULO|CAPÍTULO|CAPITULO|SECÇÃO)\b")
 ART = re.compile(r'^Artigo (\d+)º?(?:-([A-Z]))?$')
 PSTART = re.compile(r'^(\d+\.|[a-z]\)|[A-Z]\))\s')
 
