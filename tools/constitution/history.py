@@ -56,12 +56,14 @@ CHECK = {
              'palavras divididas em fim de linha em que o texto de 1995 diverge); 145 letras '
              'de alínea, em itálico, repostas pela ordem da lista e conferidas na imagem. Ortografia do Boletim '
              'mantida (por exemplo "exercicio", "fôr"); a numeração das partes também ("PARTE V" duas vezes, '
-             'seguida de "PARTE VI"). A página 18 da digitalização repete a página 17 e foi ignorada.'),
+             'seguida de "PARTE VI"). A página 18 da digitalização repete a página 17 e foi ignorada. '
+             'Na comparação com a republicação de 1995 foram corrigidas mais 63 leituras (por exemplo "É" lido "E" em 15 '
+             'parágrafos, "A plataforma", "f) A independência", letras de alínea), cada uma conferida na imagem de 1992.'),
     '1995': 'CHECK95',
 }
 
 HEAD = re.compile(r"^(PARTE|TÍTULO|CAPÍTULO|CAPITULO|SECÇÃO)\b")
-ART = re.compile(r'^Artigo (\d+)º(?:-([A-Z]))?$')
+ART = re.compile(r'^Artigo (\d+)º?(?:-([A-Z]))?$')
 PSTART = re.compile(r'^(\d+\.|[a-z]\)|[A-Z]\))\s')
 
 

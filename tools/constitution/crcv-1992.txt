@@ -14,7 +14,7 @@ mundo fazendo ruir estruturas e concepções que pareciam solidamente implantada
 Em Cabo Verde a abertura política foi anunciada em
 mil novecentos e noventa, levando à criação das condições institucionais necessárias às primeiras eleições legislativas e presidenciais num quadro de concorrência
 política.
-Foi assim que a 28 de Setembro a Assembleia Nacional Popular aprovou a Lei Constitucional nº 2/111/90
+Foi assim que a 28 de Setembro a Assembleia Nacional Popular aprovou a Lei Constitucional nº 2/III/90
 que, revogando o artigo 4º da Constituição e institucionalizando o princípio do pluralismo, consubstanciou
 um novo tipo de regime político.
 Concebida como instrumento de viabilização das
@@ -224,7 +224,7 @@ forma de dominação ou opressão política ou militar.
 todas as formas de dominação, opressão e agressão, o
 desarmamento e a solução pacífica dos conflitos, bem
 como a criação de uma ordem internacional justa e
-capaz de assegurar a paz e à amizade entre os povos.
+capaz de assegurar a paz e a amizade entre os povos.
 4. O Estado de Cabo Verde recusa a instalação de
 bases militares estrangeiras no seu território.
 5. O Estado de Cabo Verde presta às Organizações
@@ -314,7 +314,7 @@ Artigo 17º
 As normas constitucionais relativas aos direitos, liberdades e garantias vinculam todas as entidades públicas e privadas e são directamente aplicáveis.
 Artigo 18º
 (Direito de resistência)
-E reconhecido a todos os cidadãos o direito de não
+É reconhecido a todos os cidadãos o direito de não
 obedecer a qualquer ordem que ofenda os seus direitos,
 liberdades e garantias e de repelir pela força qualquer
 agressão ilícita, quando não seja possível recorrer à
@@ -579,7 +579,7 @@ domícilio.
 apreensão em domicílio durante a noite.
 Artigo 41º
 (Inviolabilidade de correspondência e de telecomunicações)
-E garantido o segredo da correspondência e das telecomunicações, salvo nos casos em que por decisão judicial proferida nos termos da lei do processo criminal
+É garantido o segredo da correspondência e das telecomunicações, salvo nos casos em que por decisão judicial proferida nos termos da lei do processo criminal
 fôr permitida a ingerência das autoridades públicas na
 correspondência ou nas telecomunicações.
 Artigo 42º
@@ -634,7 +634,7 @@ nome, à imagem, e à intimidade da vida pessoal e familiar, bem como a protecç
 5. As infracções cometidas no exercício da liberdade
 de expressão e informação farão o infractor incorrer em
 reponsabilidade civil, disciplinar e criminal, nos termos da lei.
-6. E assegurado a todas as pessoas singulares ou colectivas, em condições de igualdade e eficácia, o direito
+6. É assegurado a todas as pessoas singulares ou colectivas, em condições de igualdade e eficácia, o direito
 de resposta e de rectificação, bem como o direito de indemnização pelos danos sofridos em virtude de infracções cometidas no exercicio da liberdade de expressão e
 informação.
 Artigo 46º
@@ -688,7 +688,7 @@ lei.
 réplica estabelecido neste artigo.
 Artigo 48º
 (Liberdade de consciência, de religião e de culto)
-1. E inviolável a liberdade de consciência, de religião
+1. É inviolável a liberdade de consciência, de religião
 e de culto, todos tendo o direito de, individual ou colectivamente, professar ou não uma religião, ter uma
 convicção religiosa da sua escolha, participar em actos
 de culto e livremente exprimir a sua fé e divulgar a sua
@@ -704,13 +704,13 @@ desenvolvimento social e espiritual do povo caboverdiano.
 5. É garantida a liberdade de assistência religiosa
 nos estabelecimentos hospitalares, assistenciais, prisionais, bem como no seio das forças armadas, nos termos da lei.
 
-6. E reconhecido às igrejas o direito à utilização de
+6. É reconhecido às igrejas o direito à utilização de
 meios de comunicação social para a realização das suas
 actividades e fins, nos termos da lei.
-7. E assegurada protecção aos locais de culto, bem
+7. É assegurada protecção aos locais de culto, bem
 como aos símbolos, distintivos e ritos religiosos, sendo
 proibida a sua imitação ou ridicularização.
-8. E garantido o direito à objecção de consciência,
+8. É garantido o direito à objecção de consciência,
 nos termos da lei,
 Artigo 49º
 (Liberdade de aprender e de educar e ensinar)
@@ -739,7 +739,7 @@ livremente no território nacional, bem como o de emigrar.
 2. Só por decisão judicial podem ser impostas restrições aos direitos acima enunciados, sempre com carácter temporário.
 Artigo 51º
 (Liberdade de associação)
-1. E livre, não carecendo de qualquer autorização administrativa, a constituição de associações.
+1. É livre, não carecendo de qualquer autorização administrativa, a constituição de associações.
 2. As associações prosseguem os seus fins livremente
 e sem interferência das autoridades.
 3. A dissolução das associações ou a suspensão das
@@ -758,7 +758,7 @@ de autorização.
 autoridade competente.
 Artigo 53º
 (Liberdade de criação intelectual, artística e cultural)
-1. E livre a criação intelectual, cultural e científica,
+1. É livre a criação intelectual, cultural e científica,
 bem como a divulgação de obras literárias, artísticas e
 científicas.
 2. A lei garante a protecção dos direitos de autor.
@@ -827,7 +827,7 @@ Artigo 61º
 (Liberdade de associação profissional e sindical)
 1. A todos os trabalhadores é reconhecida a liberdade de criação de associações sindicais ou de associações profissionais para defesa dos seus interesses e direitos colectivos ou individuais.
 2. A criação de associações sindicais ou de associações profissionais não carece de autorização administrativa.
-3. E garantido às associações sindicais e às associações profissionais plena autonomia organizacional,
+3. É garantido às associações sindicais e às associações profissionais plena autonomia organizacional,
 funcional e de regulamentação interna.
 4. As associações sindicais e as associações profissionais deverão reger-se pelos princípios de organização e
 de gestão democráticas, baseada na activa participação
@@ -857,7 +857,7 @@ c) Na elaboração da legislação laboral.
 2. Aos sindicatos compete celebrar os contratos colectivos de trabalho, nos termos da lei.
 Artigo 64º
 (Direito à greve e proibição do lock-out)
-1. E garantido o direito à greve, cabendo aos trabalhadores decidir sobre a oportunidade de o exercer e
+1. É garantido o direito à greve, cabendo aos trabalhadores decidir sobre a oportunidade de o exercer e
 sobre os interesses que com ele visam defender.
 2. É proibido o lock-out.
 3. A lei regula o exercício do direito à greve.
@@ -868,7 +868,7 @@ Artigo 65º
 (Iniciativa económica privada)
 1. A todos é reconhecido o direito à livre iniciativa
 económica privada, que deverá ser exercida com respeito pela Constituição e pela lei.
-2. E reconhecido a todos o direito de criar empresas e
+2. É reconhecido a todos o direito de criar empresas e
 cooperativas, nos termos da lei.
 Artigo 66º
 (Direito à propriedade privada)
@@ -1008,7 +1008,7 @@ cultural.
 Artigo 78º
 (Cultura física e desporto)
 1. A todos é reconhecido o direito à cultura física e
-10 desporto.
+ao desporto.
 2. O Estado apoia e estimula a formação de associações e colectividades desportivas e, em colaboração com
 essas associações, promoverá a prática e a difusão da
 cultura física e do desporto.
@@ -1057,7 +1057,6 @@ Artigo 84º
 (Protecção da sociedade e do Estado)
 1. A família é o elemento fundamental e a base de
 toda a sociedade.
-14
 2. A família deverá ser protegida pela sociedade e
 pelo Estado de modo a permitir a criação das condições
 para cumprimento da sua função social e para a realização pessoal dos seus membros.
@@ -1127,7 +1126,7 @@ e) O desenvolvimento equilibrado de todas as
 regiões e o aproveitamento adequado das
 suas vantagens específicas e comparativas.
 3. As actividades económicas não devem pôr em
-causa o eco-sistema nem contribuir para oO desequilíbrio das relações entre o homem e o meio envolvente.
+causa o eco-sistema nem contribuir para o desequilíbrio das relações entre o homem e o meio envolvente.
 4. O Estado deve apoiar os agentes económicos nacionais na sua relação com o resto do mundo e apoiar, de
 modo especial, os agentes e actividades económicas que
 contribuam positivamente para a inserção de Cabo
@@ -1135,7 +1134,7 @@ Verde no sistema económico mundial.
 Artigo 89º
 (Investimento externo)
 O Estado incentiva e apoia o investimento externo
-que contribua para O desenvolvimento económico e social do pais.
+que contribua para O desenvolvimento económico e social do país.
 Artigo 90º
 (Coexistência de sectores da economia)
 1. É garantida a coexistência dos seguintes sectores
@@ -1144,15 +1143,15 @@ a) Sector público, constituído pelos meios de produção cuja propriedade e ge
 ao Estado ou outras entidades públicas;
 b) Sector privado, constituído pelos meios de produção cuja propriedade e gestão pertencem a
 pessoas singulares ou colectivas privadas, incluindo as cooperativas;
-». Poderá haver meios de produção comunitários pericentes às comunidades locais e por estas geridos.
+2. Poderá haver meios de produção comunitários pertencentes às comunidades locais e por estas geridos.
 Artigo 91º
 (Domínio Público)
 1. São bens do domínio público:
-a) As águas interiores, às águas arquipelágicas
+a) As águas interiores, as águas arquipelágicas
 e o mar territorial, seus leitos e fundos marinhos;
 b) As camadas aéreas do território nacional
 acima do limite reconhecido ao proprietário;
-c) Aplataforma continental;
+c) A plataforma continental;
 d) Os recursos vivos e não vivos, existentes nas
 águas interiores, nas águas arquipelágicas,
 no mar territorial, na zona contígua, na
@@ -1165,7 +1164,7 @@ g) As praias e a zona marítimo-terrestre;
 h) Outros que forem determinados por lei.
 2. A lei regula o regime jurídico dos bens do domínio
 público, bem como a sua gestão e conservação, estabelecendo os que integram o domínio público do Estado, o
-las autarquias e o comunitário, com respeito pelos
+das autarquias e o comunitário, com respeito pelos
 princípios da inalienabilidade, imprescritibilidade, impenhorabilidade e da desafectação.
 Artigo 92º
 (Planos)
@@ -1198,7 +1197,7 @@ Artigo 95º
 1. O sistema fiscal é estruturado com vista a satisfazer as necessidades financeiras do Estado e demais
 entidades públicas, realizar os objectivos da política
 económica e social do Estado e garantir uma justa repartição dos rendimentos e da riqueza.
-2. Os impostos são criados por lei, que determinará à
+2. Os impostos são criados por lei, que determinará a
 incidência, a taxa, os benefícios fiscais e as garantias
 dos contribuintes.
 3. Ninguém pode ser obrigado a pagar impostos que
@@ -1253,7 +1252,7 @@ encontre validamente recenseado na data das eleições
 ou da apresentação da candidatura.
 2. O recenseamento eleitoral será oficioso, obrigatório, permanente e único para todas as eleições por sufrágio directo, universal e secreto e deve corresponder
 em cada momento ao universo eleitoral.
-3. Todo o cidadão tem o direito de promover à sua
+3. Todo o cidadão tem o direito de promover a sua
 inscrição no recenseamento, de verificar se está inscrito e, em caso de erro, de requerer a respectiva rectificação, nos termos da lei.
 4. A inscrição dos eleitores no recenseamento é feita
 obrigatoriamente pela entidade recenseadora competente.
@@ -1476,7 +1475,7 @@ voto, o processo eleitoral será reaberto nos
 termos da lei;
 b) Se a morte ou incapacidade ocorrer depois de
 encerradas as mesas de voto, o processo eleitoral só será reaberto se, apurados os votos,
-o outro candidato não obtiver à maioria absoluta dos votos validamente expressos, nos
+o outro candidato não obtiver a maioria absoluta dos votos validamente expressos, nos
 termos do nº1 do artigo 121º,
 Artigo 120º
 (Data das eleições)
@@ -1497,7 +1496,7 @@ maior número de votos no primeiro escrutínio.
 das funções presidenciais de qualquer dos candidatos
 concorrentes ao segundo sufrágio observar-se-á o disposto nas alíneas a) e b) do nº2 do artigo 119º.
 4. No caso de reabertura do processo eleitoral do segundo sufrágio em virtude do disposto nas alíneas a) e
-0) do nº 2 do artigo 119º, será chamado a concorrer O
+b) do nº 2 do artigo 119º, será chamado a concorrer O
 candidato que, mantendo a sua candidatura, ocupa O
 lugar imediatamente a seguir, de acordo com os resultados eleitorais.
 5. No segundo sufrágio, a desistência de qualquer
@@ -1505,7 +1504,7 @@ candidato implica a reabertura do processo eleitoral, se
 for declarada nas quarenta e oito horas seguintes à
 proclamação dos resultados do primeiro sufrágio.
 6. Não havendo outros candidatos que, nos termos do
-1º 4, possam ser admitidos ao segundo sufrágio, ou no
+nº 4, possam ser admitidos ao segundo sufrágio, ou no
 caso de desistência de um dos candidatos ser declarada
 depois de decorrido o prazo referido no nº 5, considera-se imediatamente eleito o outro candidato.
 SECÇÃO III
@@ -1549,7 +1548,7 @@ emblemas que sejam iguais ou confundíveis com os
 símbolos nacionais ou regionais.
 Artigo 126º
 (Proibição de partidos de âmbito regional ou local)
-1. E proibida a constituição de partidos políticos de
+1. É proibida a constituição de partidos políticos de
 âmbito regional ou local, com objectivos programáticos
 do mesmo âmbito, que se proponham a utilizar meios
 subversivos ou violentos na prossecução dos seus fins
@@ -1564,7 +1563,7 @@ na lei.
 Artigo 128º
 (Benefícios)
 A lei regula os benefícios a atribuir pelo Estado aos
-partidos políticos e estabelece as regras de concretização dos demais preceitos constitucionais relativos aos Í
+partidos políticos e estabelece as regras de concretização dos demais preceitos constitucionais relativos aos
 partidos políticos.
 PARTE V
 DA ORGANIZAÇÃO DO PODER POLÍTICO
@@ -1597,10 +1596,9 @@ funcionem em assembleia, excepto nos casos expressamente previstos na lei.
 acima referidos.
 Artigo 133º
 (Quorum e maioria relativa)
-7
 1. Os órgãos colegiais só podem funcionar e deliberar com a presença da maioria do número legal dos
 seus membros.
-2. Às deliberações dos órgãos colegiais são tomadas
+2. Ás deliberações dos órgãos colegiais são tomadas
 por pluralidade de votos, excepto nos casos em que a
 Constituição, a lei ou os respectivos regimentos exigirem maioria qualificada.
 3. Para efeitos de apuramento da maioria não são
@@ -1776,7 +1774,7 @@ de apreciar e o prazo dentro do qual tal convocação
 deve ser feita, cabendo ao Presidente da Assembleia
 Nacional proceder à convocação requerida dentro do
 prazo indicado.
-4. No caso referido na alínea Ah) don º 2, não estando
+4. No caso referido na alínea h) do nº 2, não estando
 reunida a Assembleia Nacional, nem sendo possível a
 sua imediata reunião, a autorização pode ser dada pela
 sua Comissão permanente, mas terá sempre de ser ratificada pelo Plenário na primeira reunião posterior à
@@ -1796,7 +1794,7 @@ c) Nomear e exonerar embaixadores, representantes permanentes e enviados extraor
 d) Receber as cartas credenciais e aceitar a acreditação dos representantes diplomáticos estrangeiros.
 Artigo 149º
 (Veto)
-1. Sempre que o Presidente da República exerça o direito de veto político deve devolver a diploma ao órgão
+1. Sempre que o Presidente da República exerça o direito de veto político deve devolver o diploma ao órgão
 que o aprovou, solicitando-lhe, em mensagem fundamentada, nova apreciação do mesmo.
 2. Tratando-se de diploma da Assembleia Nacional,
 se esta, no prazo de cento e vinte dias contados da data
@@ -1813,10 +1811,9 @@ ser praticados sob proposta ou depois de ouvido o Governo são referendados pelo
 pena de inexistência Jurídica.
 3. São ainda referendados pelo Primeiro Ministro os
 actos legislativos do Governo e os decretos regulamentares, sob pena de inexistência jurídica.
-E
 Artigo 151º
 (Actos do Presidente da República interino)
-O Presidente da República interino não pode praticar os actos previstos nas alíneas e), P), h), j), e 1), do
+O Presidente da República interino não pode praticar os actos previstos nas alíneas e), f), h), j), e l), do
 nº 1 e nas alineas e), f), g), e h) do nº 2 do artigo
 147º.
 TÍTULO III
@@ -1854,7 +1851,7 @@ em caso de estado de sítio ou de emergência, durante a
 vigência deste e até ao trigésimo dia posterior à sua
 cessação ou, ainda, depois de apresentada uma moção
 de confiança ou de censura e até ao décimo dia seguinte ao da votação da moção.
-2. E juridicamente inexistente o acto de dissolução
+2. É juridicamente inexistente o acto de dissolução
 praticado com violação do disposto no número anterior.
 3. A dissolução não põe termo ao mandato dos Deputados nem prejudica a subsistência, competência e
 funcionamento da Comissão permanente até à abertura da sessão constitutiva da nova assembleia eleita.
@@ -1896,7 +1893,6 @@ Artigo 160º
 termos previstos na Constituição.
 2. A Comissão permanente é composta pelo Presidente da Assembleia Nacional que a preside, pelos
 Vice-Presidentes e Secretários da Mesa e por um representante de cada grupo parlamentar.
-»
 3. No caso de o partido ou força política com assento
 na Assembleia não ter grupo parlamentar constituído,
 fará parte da Comissão permanente um seu representante.
@@ -2024,7 +2020,7 @@ a) À Mesa da Assembleia Nacional, nos casos
 previstos na lei;
 b) Ao Governo para a aprovação de Tratados ou
 Acordos Internacionais;
-2. A resolução que autoriza o Presidente da Republica a declarar o estado de sítio e de emergência e à
+2. A resolução que autoriza o Presidente da República a declarar o estado de sítio e de emergência e a
 ausentar-se do território nacional é adoptada mediante
 pedido fundamentado do Presidente da República à Assembleia Nacional.
 3. A iniciativa de moções compete aos Deputados e,
@@ -2039,8 +2035,8 @@ proposta de referendo compreende um debate na generalidade e outro na especialid
 final global.
 3. Por deliberação do Plenário da Assembleia Nacional, os projectos e propostas de lei podem ser votados
 na especialidade pelas Comissões Especializadas, sem
-prejuízo do poder de avocação pela Assembleia para à
-votação final global, que deverá incidir sobre o texto ja
+prejuízo do poder de avocação pela Assembleia para a
+votação final global, que deverá incidir sobre o texto já
 votado na especialidade pela Comissão Especializada.
 4. Os projectos de leis constitucionais, os projectos e
 propostas de leis orgânicas e de bases serão obrigatoriamente votadas na especialidade pelo Plenário da Assembleia Nacional.
@@ -2052,7 +2048,7 @@ por maioria de dois terços dos deputados em efectividade de funções.
 propostas de lei são aprovados por maioria absoluta
 dos Deputados em efectividade de funções.
 3. Os projectos e propostas de lei orgânica que tenham por objecto as matérias constantes nas alíneas
-c), é), h) e 1) do nº 1 do artigo 187º são aprovados por
+c), g), h) e i) do nº 1 do artigo 187º são aprovados por
 maioria de dois terços dos deputados presentes, desde
 que superior à maioria dos deputados em efectividade
 de funções.
@@ -2093,7 +2089,7 @@ consideradas justificadas e motivo de adiamento dos
 actos ou diligências.
 4. O mandato do Deputado preso em flagrante delito
 por crime punível com pena de prisão cujo limite
-máximo seja superior à dois anos fica automaticamente suspenso, a partir da data em que tal facto for
+máximo seja superior a dois anos fica automaticamente suspenso, a partir da data em que tal facto for
 comunicado à Assembleia Nacional.
 Artigo 178º
 (Direitos e Regalias dos Deputados)
@@ -2118,7 +2114,7 @@ Administração ou de qualquer entidade pública informações e publicações �
 considere indispensáveis ao exercício das
 suas funções;
 e) Fazer perguntas e interpelações ao Governo,
-à Administração Pública ou a qualquer entidade pública e obter resposta em prazo razoavel;
+à Administração Pública ou a qualquer entidade pública e obter resposta em prazo razoável;
 f) Requerer a constituição de Comissões Eventuais, nos termos do Regimento da Assembleia Nacional;
 g) Os demais constantes do Regimento da Assembleia Nacional e do Estatuto dos Deputados.
 Artigo 180º
@@ -2138,7 +2134,7 @@ das suas funções os Deputados e os Grupos Parlamentares não respondem civil, 
 autorização da Assembleia Nacional, salvo em caso de
 flagrante delito por crime a que corresponda pena de
 prisão cujo limite máximo seja superior a dois anos e,
-fora de flagrante delito por crime à que corresponda
+fora de flagrante delito por crime a que corresponda
 pena cujo limite máximo seja superior a oito anos de
 prisão.
 3. Salvo no caso previsto na segunda parte do nº 2,
@@ -2253,7 +2249,7 @@ f) Regime geral da função pública, do estatuto
 dos funcionários e da responsabilidade civil
 do Estado;
 g) Bases gerais da organização da Administração
-Publica;
+Pública;
 h) Sistema monetário e padrão de pesos e medidas;
 i) Sistema financeiro e bancário;
 j) Direito sindical e direito à greve;
@@ -2302,16 +2298,15 @@ Artigo 191º
 suas funções de fiscalização política genérica:
 a) Fiscalizar o cumprimento da Constituição e
 das leis;
-b) Fiscalizar à aplicação do estado de sítio ou de
+b) Fiscalizar a aplicação do estado de sítio ou de
 emergência.
 2. Compete à Assembleia Nacional, no exercício das
 suas funções de autorização:
 a) Autorizar o Presidente da República a declarar a guerra e a fazer a paz;
-b) Autorizar ou ratificar, nos termos da alínea À)
+b) Autorizar ou ratificar, nos termos da alínea h)
 do nº 2 e do nº 4 do artigo 147º, a declaração
 do estado de sítio ou de emergência;
-c) Autorizar à ausência do Presidente da República do território nacional.
-e
+c) Autorizar a ausência do Presidente da República do território nacional.
 3. Compete à Assembleia Nacional no exercício das
 suas funções de fiscalização política e de autorização:
 a) Apreciar o programa do governo e o seu relatório de actividades;
@@ -2325,14 +2320,14 @@ sejam de dívida flutuante, e estabelecer o limite máximo dos avales a conceder
 f) Exercer outras competências que lhe sejam
 conferidas pela Constituição e pela lei.
 Artigo 192º
-(Competência em relação à outros órgãos)
+(Competência em relação a outros órgãos)
 Compete à Assembleia Nacional, relativamente a outros órgãos:
 a) "Testemunhar a tomada de posse e a renúncia
 do Presidente da República;
 b) Requerer ao Procurador-Geral da República o
 exercício da acção penal contra o Presidente
 da República, nos termos do artigo 144º;
-c) Propôr ao Presidente da República à realização de referendo nos termos do artigo 108º e
+c) Propôr ao Presidente da República a realização de referendo nos termos do artigo 108º e
 do nº 4 do artigo 109º;
 d) Requerer ao Procurador-Geral da República o
 exercício da acção penal contra os membros
@@ -2436,7 +2431,7 @@ CAPÍTULO II
 INÍCIO E TERMO DAS FUNÇÕES
 Artigo 203º
 (Início e cessação das funções do Governo)
-O Governo inicia as suas funções com a posse do Primeiro-Ministro e dos Ministros e cessa-as com à sua
+O Governo inicia as suas funções com a posse do Primeiro-Ministro e dos Ministros e cessa-as com a sua
 demissão, ou exoneração, morte, incapacidade física ou
 psíquica permanente do Primeiro-Ministro.
 Artigo 204º
@@ -2846,7 +2841,7 @@ pode ser feita sob condição, deve ser declarada por escrito ao Presidente do S
 torna-se efectiva com a tomada de posse do novo juiz
 eleito.
 4. Compete ao Plenário do Supremo Tribunal de Justiça verificar a ocorrência das situações referidas nas
-alíneas a) a 0) do nº 1 deste artigo.
+alíneas a) a c) do nº 1 deste artigo.
 5. O Presidente do Supremo Tribunal de Justiça
 mandará publicar no jornal oficial da República a declaração de cessação de funções por qualquer dos factos
 referidos no nº 1 deste artigo.
@@ -2859,7 +2854,7 @@ das resoluções de conteúdo material normativo ou individual e concreto;
 b) Apreciar a legalidade das resoluções de
 conteúdo material normativo ou individual e
 concreto;
-c) Verificar a morte e declarar a incapacidade física ou psiquíca permanente do Presidente
+c) Verificar a morte e declarar a incapacidade física ou psíquica permanente do Presidente
 da República, e declarar os impedimentos
 temporários para o exercício das suas funções;
 d) Verificar a perda do cargo do Presidente da
@@ -3232,9 +3227,9 @@ b) Primeiro Ministro;
 c) Presidente do Supremo Tribunal de Justiça;
 d) Procurador-Geral da República;
 e) Presidente do Conselho para os Assuntos Regionais;
- Dois cidadãos escolhidos pelo Presidente da
+f) Dois cidadãos escolhidos pelo Presidente da
 República;
-f) Dois cidadãos escolhidos pela Assembleia Nacional.
+g) Dois cidadãos escolhidos pela Assembleia Nacional.
 3. Os cidadãos referidos nas alíneas f) e g) do nº 2
 não podem ser Deputados, titulares de qualquer órgão
 de soberania ou dos órgãos electivos das autarquias
@@ -3306,7 +3301,7 @@ Artigo 282º
 1. O Conselho para Assuntos Regionais emite parecer sobre todas as questões de relevante interesse para
 o desenvolvimento regional, por iniciativa de qualquer
 dos seus membros ou a solicitação da Assembleia Nacional, do Presidente da República ou do Governo.
-2. E obrigatória a solicitação do parecer do Conselho
+2. É obrigatória a solicitação do parecer do Conselho
 para Assuntos Regionais relativamente ao Plano Nacional de Desenvolvimento, aos Planos Regionais de
 Desenvolvimento, aos projectos e propostas de lei
 sobre autarquias locais e sobre finanças locais.
@@ -3332,7 +3327,7 @@ a) Lei (Constitucional, os actos que aprovem ou
 alterem a Constituição;
 b) Lei orgânica, os actos previstos nas alíneas c),
 e), f), g), h), e i) do nº 1 do artigo 187º;
-c) Lei de bases, os actos previstos no nº 2 do artigo 187º e nas alíneas e), g), 1) e m) do artigo
+c) Lei de bases, os actos previstos no nº 2 do artigo 187º e nas alíneas e), g), l) e m) do artigo
 188º;
 d) Lei, os demais actos do nº 1 do artigo 187º e
 do artigo 188º e ainda os actos previstos na
@@ -3418,7 +3413,7 @@ que a lei confira força obrigatória geral;
 g) Os regulamentos da Administração Pública directa e indirecta e dos órgãos do poder local;
 h) Os resultados de eleições e de referendos de
 nível nacional;
-i) Os actosadministrativos de eficácia externa;
+i) Os actos administrativos de eficácia externa;
 j) Em geral, qualquer acto de conteúdo genérico
 dos órgãos de soberania ou do poder local.
 2. Os demais actos não previstos no número anterior
@@ -3519,7 +3514,6 @@ maioria absoluta dos Deputados em efectividade de
 funções.
 3. Se o Supremo Tribunal de Justiça se pronunciar
 pela inconstitucionalidade formal ou orgânica do Tratado ou Acordo Internacional, a aprovação deste terá
-o
 de ser feita pela Assembleia Nacional nos termos do nº
 2 do artigo 300º.
 Artigo 303º
@@ -3559,7 +3553,6 @@ constitucionalidade, tenham legitimidade para interpôr recurso.
 2. O recurso referido no Artigo anterior só pode ser
 interposto depois de esgotadas as vias de recurso estabelecidas na lei do processo em que foi proferida a decisão e é restrito à questão da inconstitucionalidade ou
 da ilegalidade, conforme o caso.
-o
 3. O recurso das decisões previstas na alínea c) do nº
 1 e da primeira parte da alínea a) do nº 2 do artigo
 antecedente é obrigatório para o Ministério Público.
@@ -3640,7 +3633,7 @@ de soberania e do poder local;
 d) A separação e a interdependência dos órgãos
 de soberania;
 e) A autonomia do poder local;
-f) Aindependência dos Tribunais;
+f) A independência dos Tribunais;
 g) O pluralismo de expressão e de organização
 política e o direito de oposição.
 2. As leis de revisão não podem, ainda, restringir ou
