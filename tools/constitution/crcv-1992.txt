@@ -808,7 +808,7 @@ Artigo 59º
 1. Todos têm direito a retribuição proporcional à
 quantidade e qualidade do trabalho e à segurança no
 emprego.
-2. São proibidos os despedimentos por motivos poliíticos ou ideológicos.
+2. São proibidos os despedimentos por motivos políticos ou ideológicos.
 3. São ilegais os despedimentos sem causa legítima
 estatuída por lei.
 4. Todos os trabalhadores têm ainda direito à organização do trabalho em condições dignificantes, à prestação de trabalho em condições de higiene e segurança,
@@ -1009,7 +1009,7 @@ Artigo 78º
 (Cultura física e desporto)
 1. A todos é reconhecido o direito à cultura física e
 10 desporto.
-2. O Estado apoia e estimula a formação de associaões e colectividades desportivas e, em colaboração com
+2. O Estado apoia e estimula a formação de associações e colectividades desportivas e, em colaboração com
 essas associações, promoverá a prática e a difusão da
 cultura física e do desporto.
 Artigo 79º
@@ -1164,9 +1164,9 @@ f) As estradas e os caminhos públicos;
 g) As praias e a zona marítimo-terrestre;
 h) Outros que forem determinados por lei.
 2. A lei regula o regime jurídico dos bens do domínio
-público, bem como a sua gestão e conservação, estabeecendo os que integram o domínio público do Estado, o
+público, bem como a sua gestão e conservação, estabelecendo os que integram o domínio público do Estado, o
 las autarquias e o comunitário, com respeito pelos
-princípios da inalienabilidade, imprescritibilidade, imrenhorabilidade e da desafectação.
+princípios da inalienabilidade, imprescritibilidade, impenhorabilidade e da desafectação.
 Artigo 92º
 (Planos)
 1. O desenvolvimento económico e social de Cabo
@@ -1439,7 +1439,7 @@ máximo, a um quinto dos votos apurados no território
 nacional,
 3. Se a soma dos votos dos eleitores recenseados no
 estrangeiro ultrapassar o limite referido na última
-parte do número antecedente, será convertido em numero igual a esse limite e o conjunto de votos obtidos
+parte do número antecedente, será convertido em número igual a esse limite e o conjunto de votos obtidos
 por cada candidato será convertido na respectiva proporção.
 4. Lei especial regulará a eleição do Presidente da
 República.
@@ -1516,7 +1516,7 @@ Artigo 122º
 em cada colégio eleitoral, dispondo o cidadão eleitor de
 um voto singular de lista.
 2. O número de candidatos efectivos em cada lista
-proposta à eleição deverá ser igual ao numero dos
+proposta à eleição deverá ser igual ao número dos
 mandatos atribuídos ao respectivo colégio eleitoral.
 3. O número de candidatos suplentes deverá ser, no
 máximo, igual ao número dos mandatos atribuídos ao
@@ -1635,7 +1635,7 @@ CAPÍTULO I
 DEFINIÇÃO, MANDATO E POSSE
 Artigo 137º
 (Definição)
-1. O Presidente da República é o garante da unidade da Nação e do Estado, da integridade do territorio, da independência nacional e vigia e garante o cumprimento da Constituição e dos Tratados Internacionais.
+1. O Presidente da República é o garante da unidade da Nação e do Estado, da integridade do território, da independência nacional e vigia e garante o cumprimento da Constituição e dos Tratados Internacionais.
 2. O Presidente da República representa interna e
 externamente a República de Cabo Verde e, por inerência das suas funções, é o Comandante Supremo das
 Forças Armadas.
@@ -1948,7 +1948,7 @@ A Assembleia Nacional reúne-se, para início da legislatura, no vigésimo dia s
 dos resultados eleitorais no jornal oficial da República.
 Artigo 166º
 (Reunião extraordinária)
-1. Fora do período normal de funcionamento, a Àssembleia Nacional pode reunir-se extraordinariamente, em caso de guerra, estado de sítio ou de emergência, para apreciar o programa do Governo, ou para
+1. Fora do período normal de funcionamento, a Assembleia Nacional pode reunir-se extraordinariamente, em caso de guerra, estado de sítio ou de emergência, para apreciar o programa do Governo, ou para
 se ocupar de assunto específico urgente e de relevante
 interesse nacional.
 2. A Assembleia pode ainda ser convocada extraordinariamente a requerimento do Presidente da República para tratar de assuntos específicos, nos termos da
@@ -2026,7 +2026,7 @@ b) Ao Governo para a aprovação de Tratados ou
 Acordos Internacionais;
 2. A resolução que autoriza o Presidente da Republica a declarar o estado de sítio e de emergência e à
 ausentar-se do território nacional é adoptada mediante
-pedido fundamentado do Presidente da República à Àssembleia Nacional.
+pedido fundamentado do Presidente da República à Assembleia Nacional.
 3. A iniciativa de moções compete aos Deputados e,
 ainda, ao Governo relativamente às moções de confiança.
 SECÇÃO II
@@ -2118,7 +2118,7 @@ Administração ou de qualquer entidade pública informações e publicações �
 considere indispensáveis ao exercício das
 suas funções;
 e) Fazer perguntas e interpelações ao Governo,
-à Administração Publica ou a qualquer entidade pública e obter resposta em prazo razoavel;
+à Administração Pública ou a qualquer entidade pública e obter resposta em prazo razoavel;
 f) Requerer a constituição de Comissões Eventuais, nos termos do Regimento da Assembleia Nacional;
 g) Os demais constantes do Regimento da Assembleia Nacional e do Estatuto dos Deputados.
 Artigo 180º
@@ -2208,12 +2208,12 @@ b) Amnistia, perdões genéricos, indulto e comutação de penas;
 c) Referendo nacional e local;
 d) Serviços de informação, bem como segredo de
 Estado;
-e) Processo de fiscalização da constitucionaldade;
+e) Processo de fiscalização da constitucionalidade;
 f) Organização da Defesa Nacional;
 g) Estado de sitio e de emergência;
 h) Partidos políticos e Estatuto da Oposição;
 i) Eleições dos titulares dos órgãos de soberania,
-das autarquias locais e dos restantes orgãos
+das autarquias locais e dos restantes órgãos
 do poder político eleitos por sufrágio universal, directo e periódico;
 j) Definição dos limites das águas territoriais,
 zona económica exclusiva e fundos marinhos;
@@ -2243,7 +2243,7 @@ Compete exclusivamente à Assembleia Nacional,
 salvo autorização legislativa concedida ao Governo,
 fazer leis sobre as seguintes matérias:
 a) Direitos, liberdades e garantias;
-b) Estado e capacidade das pessoas, direito de familia e das sucessões;
+b) Estado e capacidade das pessoas, direito de família e das sucessões;
 c) Definição de crimes, penas e medidas de segurança e os respectivos pressupostos, bem
 como o processo criminal;
 d) Organização dos Tribunais e Estatuto dos magistrados;
@@ -2293,7 +2293,7 @@ b) Os Tratados de participação de Cabo Verde
 em organizações internacionais, de amizade,
 paz, defesa, assuntos militares e os demais
 que o Governo entenda submeter-lhe;
-c) A adesão a qualquer Tratado que verse materias da sua competência reservada, absoluta
+c) A adesão a qualquer Tratado que verse matérias da sua competência reservada, absoluta
 ou relativamente, bem como a desvinculação
 destes Tratados.
 Artigo 191º
@@ -2309,7 +2309,7 @@ suas funções de autorização:
 a) Autorizar o Presidente da República a declarar a guerra e a fazer a paz;
 b) Autorizar ou ratificar, nos termos da alínea À)
 do nº 2 e do nº 4 do artigo 147º, a declaração
-do estado de sitio ou de emergência;
+do estado de sítio ou de emergência;
 c) Autorizar à ausência do Presidente da República do território nacional.
 e
 3. Compete à Assembleia Nacional no exercício das
@@ -2341,7 +2341,7 @@ e) Eleger dois membros do Conselho da República;
 f) Eleger um Juiz do Supremo Tribunal de Justiça e três vogais do Conselho Superior de
 Magistratura;
 g) Eleger os membros de outros órgãos do poder
-político cuja designação lhe seja consiitucionalmente conferida;
+político cuja designação lhe seja constitucionalmente conferida;
 h) Exercer outras competências conferidas pela
 Constituição e pela lei.
 Artigo 193º
@@ -2420,7 +2420,7 @@ altos funcionários do Estado que, para,o efeito, forem
 convocados pelos respectivos presidentes.
 Artigo 201º
 (Organização dos Ministérios e Secretarias de Estado)
-Por Decreto-Lei serão estabelecidos o número, a desigmação, a estrutura e as atribuições dos Ministérios e
+Por Decreto-Lei serão estabelecidos o número, a designação, a estrutura e as atribuições dos Ministérios e
 Secretarias de Estado e os processos de coordenação
 entre eles.
 Artigo 202º
@@ -3566,7 +3566,7 @@ antecedente é obrigatório para o Ministério Público.
 Artigo 306º
 (Forma das decisões do Tribunal Constitucional)
 1. Nos casos previstos no artigo 302º a pronúncia do
-Supremo Tribunal de Justiça revestirá a forma de Parécer.
+Supremo Tribunal de Justiça revestirá a forma de Parecer.
 2. Nos demais casos as decisões do Supremo Tribunal de Justiça terão a denominação de Acórdão.
 3. As decisões do Supremo Tribunal de Justiça, que
 tenham por objecto a fiscalização da constitucionalidade ou ilegalidade serão integralmente publicadas no
@@ -3574,7 +3574,7 @@ jornal oficial.
 Artigo 307º
 (Efeitos dos Acórdãos e dos Pareceres)
 1. Os Acórdãos do Supremo Tribunal de Justiça, que
-tenham por objecto a fiscalização da constitucionalidade ou ilegalidade, qualquer que tenha sido o processo em que hajam sido proferidos, têm força obrigatoória geral. :
+tenham por objecto a fiscalização da constitucionalidade ou ilegalidade, qualquer que tenha sido o processo em que hajam sido proferidos, têm força obrigatória geral. :
 2. Os Pareceres terão os efeitos estabelecidos no artigo 302º.
 Artigo 308º
 (Efeitos da declaração da inconstitucionalidade)

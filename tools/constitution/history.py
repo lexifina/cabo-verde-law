@@ -51,8 +51,9 @@ VERSIONS = {
              'The same Boletim Oficial republishes the whole text, held in constituicao/1995/.'),
 }
 CHECK = {
-    '1992': ('322/322 artigos; 29 825 palavras, das quais 29 535 (99,0%) lidas igualmente por duas passagens '
-             'independentes de reconhecimento óptico (página inteira e por colunas) e 145 lidas na imagem; 145 letras '
+    '1992': ('322/322 artigos; 29 825 palavras, das quais 29 516 (99,0%) lidas igualmente por duas passagens '
+             'independentes de reconhecimento óptico (página inteira e por colunas) e 164 lidas na imagem (incluindo as '
+             'palavras divididas em fim de linha em que o texto de 1995 diverge); 145 letras '
              'de alínea, em itálico, repostas pela ordem da lista e conferidas na imagem. Ortografia do Boletim '
              'mantida (por exemplo "exercicio", "fôr"); a numeração das partes também ("PARTE V" duas vezes, '
              'seguida de "PARTE VI"). A página 18 da digitalização repete a página 17 e foi ignorada.'),
