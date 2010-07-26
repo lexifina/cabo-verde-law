@@ -2,6 +2,8 @@
 
 CRCV · 3 versions, from 1999-11-23 (latest in force: 2010-05-03) · <https://www.tribunalconstitucional.cv/index.php/leis-constitucionais/>
 
+Notas: as leis constitucionais de 1992 a 2010, com os títulos da lista do Tribunal Constitucional: [notes.json](notes.json).
+
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Anexos (Hino Nacional) | [anexo.md](anexo.md) | 1 | 2010-05-03 |
