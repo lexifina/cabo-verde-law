@@ -1,5 +1,22 @@
 {
-  "status": [],
+  "status": [
+    {
+      "provision": "Artigo 294.º",
+      "state": "spent",
+      "by": "instalação do Tribunal Constitucional (Declaração da Instalação do TC: \"Aos quinze dias do mês de outubro de 2015\"); o artigo vigora \"enquanto o Tribunal Constitucional não for legalmente instalado\"",
+      "date": "2015-10-15",
+      "source": "https://www.tribunalconstitucional.cv/index.php/declaracao-da-instalacao-do-tc/",
+      "basis": "own terms; event/date confirmed by Tribunal Constitucional (tribunalconstitucional.cv)"
+    },
+    {
+      "provision": "Artigo 295.º",
+      "state": "spent",
+      "by": "instalação do Tribunal Constitucional (Declaração da Instalação do TC: \"Aos quinze dias do mês de outubro de 2015\"); o artigo vigora \"enquanto o Tribunal Constitucional não for legalmente instalado\"",
+      "date": "2015-10-15",
+      "source": "https://www.tribunalconstitucional.cv/index.php/declaracao-da-instalacao-do-tc/",
+      "basis": "own terms; event/date confirmed by Tribunal Constitucional (tribunalconstitucional.cv)"
+    }
+  ],
   "notes": [
     {
       "provision": "Constituição (texto original de 1992)",
