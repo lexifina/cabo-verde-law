@@ -2,7 +2,7 @@
 
 CRCV · 3 versions, from 1999-11-23 (latest in force: 2010-05-03) · <https://www.tribunalconstitucional.cv/index.php/leis-constitucionais/>
 
-Notas: as leis constitucionais de 1992 a 2010, com os títulos da lista do Tribunal Constitucional: [notes.json](notes.json).
+Notas: as leis constitucionais de 1992 a 2010, com os títulos da lista do Tribunal Constitucional, e as disposições transitórias caducadas (artigos 294.º e 295.º): [notes.json](notes.json).
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
